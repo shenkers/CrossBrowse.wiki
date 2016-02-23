@@ -24,7 +24,9 @@ You will be presented with the following prompt:
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/load_track.png" width="400">
 
-Where you can select the files you wish to load, and the genome that they should be displayed relative to. Using this menu the browser can load BAM, BED, BW (big-wig), GTF format files.
+Where you can select the files you wish to load, and the genome that they should be displayed relative to. Using this menu the browser can load BAM, BED, BW (big-wig), GTF format files. After loading some tracks for each genome and setting the viewed coordinates, the browser should look something like this:
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/loaded_tracks.png" >
 
 Once all your genomes have been loaded you can load whole genome alignments by going to the menu and selecting ```File```->```Load Alignments```. 
 
@@ -33,8 +35,6 @@ Once all your genomes have been loaded you can load whole genome alignments by g
 You will be presented with the following prompt:
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/load_chain.png" >
-
-
 
 that allows you to load pairwise alignments between the genomes in your session. Here, if the session has <i>k</i> genomes loaded, it is only necessary to load <i>k-1</i> pairwise alignments such that all your genomes are mutually reachable. Consider the case where <i>k=3</i>, then there are 3 valid combinations of alignment files you can load at this window as depicted below.
 
