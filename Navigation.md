@@ -15,3 +15,5 @@ The frame of reference can be inverted using the last button.
 # Coordinate conversion (liftOver)
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/navigation_menu_bar.png" width="400">
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/lift_over_recommendations.png" width="400">
