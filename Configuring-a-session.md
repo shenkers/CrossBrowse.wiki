@@ -10,13 +10,19 @@ The first step to configure the genome browser is to identify the genomes you wi
 
 You will be presented with the following prompt:
 
-where you can specify the identifier for the genome you will be using. To view multiple genomes in a single session simply use this menu to add additional genomes. Once you click ```Ok``` the main view window will be updated to include a new partition for the added genome, as shown below:
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/load_genome.png" >
+
+where you can specify the identifier for the genome you will be using. To view multiple genomes in a single session simply use this menu to add additional genomes. Once you click ```Ok``` the main view window will be updated to include a new partition for the added genome, as shown below (here 3 genomes have been loaded):
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/loaded_genomes.png" >
 
 Once at least one genome has been specified, you can start loading data tracks by going to the menu and selecting ```Tracks``` -> ```Load Track```. 
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/track_menu_bar.png" width="400">
 
 You will be presented with the following prompt:
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/load_track.png" width="400">
 
 Where you can select the files you wish to load, and the genome that they should be displayed relative to. Using this menu the browser can load BAM, BED, BW (big-wig), GTF format files.
 
@@ -26,7 +32,13 @@ Once all your genomes have been loaded you can load whole genome alignments by g
 
 You will be presented with the following prompt:
 
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/load_chain.png" >
+
+
+
 that allows you to load pairwise alignments between the genomes in your session. Here, if the session has <i>k</i> genomes loaded, it is only necessary to load <i>k-1</i> pairwise alignments such that all your genomes are mutually reachable. Consider the case where <i>k=3</i>, then there are 3 valid combinations of alignment files you can load at this window as depicted below.
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/chain_combos.png" width="800" >
 
 # Configuration file
 
