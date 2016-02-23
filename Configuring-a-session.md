@@ -2,15 +2,29 @@ Welcome to the ComparativeBrowser wiki!
 
 # Configuring the browser
 
-To configure the genome browser it is necessary to identify the genomes you will be using. To do this select ```File``` -> ```Add Genome```. You will be presented with the following prompt:
+When the browser is first started you will be presented with an empty window as follows:
 
-where you can specify the identifier for the genome you will be using. To view multiple genomes in a single session simply use this menu to add additional genomes.
+The first step to configure the genome browser is to identify the genomes you will be using. To do this select ```File``` -> ```Add Genome```. 
 
-Once at least one genome has been specified, you can start loading data tracks by going to the menu and selecting ```Tracks``` -> ```Load Track```. You will be presented with the following prompt:
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/file_menu_bar.png" width="400">
+
+You will be presented with the following prompt:
+
+where you can specify the identifier for the genome you will be using. To view multiple genomes in a single session simply use this menu to add additional genomes. Once you click ```Ok``` the main view window will be updated to include a new partition for the added genome, as shown below:
+
+Once at least one genome has been specified, you can start loading data tracks by going to the menu and selecting ```Tracks``` -> ```Load Track```. 
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/track_menu_bar.png" width="400">
+
+You will be presented with the following prompt:
 
 Where you can select the files you wish to load, and the genome that they should be displayed relative to. Using this menu the browser can load BAM, BED, BW (big-wig), GTF format files.
 
-Once all your genomes have been loaded you can load whole genome alignments by going to the menu and selecting ```File```->```Load Alignments```. You will be presented with the following prompt:
+Once all your genomes have been loaded you can load whole genome alignments by going to the menu and selecting ```File```->```Load Alignments```. 
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/load_alignment_bar.png" width="400">
+
+You will be presented with the following prompt:
 
 that allows you to load pairwise alignments between the genomes in your session. Here, if the session has <i>k</i> genomes loaded, it is only necessary to load <i>k-1</i> pairwise alignments such that all your genomes are mutually reachable. Consider the case where <i>k=3</i>, then there are 3 valid combinations of alignment files you can load at this window as depicted below.
 
