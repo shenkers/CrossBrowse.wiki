@@ -40,6 +40,10 @@ that allows you to load pairwise alignments between the genomes in your session.
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/chain_combos.png" width="800" >
 
+Once the alignments are loaded the synteny overlay will be displayed:
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/loaded_alignments.png" >
+
 # Configuration file
 
 If you have many genomes and tracks to load the configuration process can be tedious. If you frequently need the same session configured you can specify the configuration in a script. The steps outlined above each have an analogous representation in the script. The script is formed from a series of configuration commands executed in sequence. The list of available commands are:
