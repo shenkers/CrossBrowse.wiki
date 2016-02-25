@@ -30,6 +30,8 @@ Where you can select the files you wish to load, and the genome that they should
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/loaded_tracks.png" >
 
+To enable efficient access, some flat files (BED, GTF) are indexed before loading, so you may experience a delay the first time the file is loaded by the browser. The generated index is cached on disk, so these delays are avoided in subsequent sessions.
+
 # Loading genome alignments
 
 Once all your genomes have been loaded you can load whole genome alignments by going to the menu and selecting ```File```->```Load Alignments```. 
