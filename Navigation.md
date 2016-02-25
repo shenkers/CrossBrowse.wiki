@@ -10,10 +10,16 @@ Using the query box you can set the viewed coordinates for each genome by specif
 
 Zoom buttons allow the displayed segment to be zoomed in and out:
 
-The frame of reference can be inverted using the last button.
+In some instances the orientation of gene is flipped between two Genomes. In this case, the <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/invert_ref_button.png" > button can be used to invert the frame of reference, so that chromosomal coordinates are displayed in decreasing order from left-to-right.
 
 # Coordinate conversion (liftOver)
 
+Once pairwise alignment have been loaded (see [Configuration instructions](https://github.com/shenkers/ComparativeBrowser/wiki/Configuring-a-session#loading-genome-alignment) ) the liftOver functionality will be enabled from the ```Navigation``` menu:
+
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/navigation_menu_bar.png" width="400">
 
+You will be presented with the following prompt:
+
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/lift_over_recommendations.png" width="400">
+
+The toggle box at the top of this window allows you to select the direction of the liftOver. In the above example we have selected ``` dm3 -> droYak2 ``` which means that liftOver will use the alignment and the coordinates of the view for the ```dm3``` genome to set the coordinates in ```droYak2``` genome. In this case the viewed segment of the ```dm3``` genome maps to two different contigs in ```droYak2```, so you are presented with a list of alternative choices.
