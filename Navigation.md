@@ -14,7 +14,7 @@ In some instances the orientation of gene is flipped between two Genomes. In thi
 
 # Coordinate conversion (liftOver)
 
-Once pairwise alignment have been loaded (see [Configuration instructions](https://github.com/shenkers/ComparativeBrowser/wiki/Configuring-a-session#loading-genome-alignment) ) the liftOver functionality will be enabled from the ```Navigation``` menu:
+Once pairwise alignment have been loaded (see [Configuration instructions](Configuring-a-session#loading-genome-alignments) ) the liftOver functionality will be enabled from the ```Navigation``` menu:
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/navigation_menu_bar.png" width="400">
 
