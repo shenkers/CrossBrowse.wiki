@@ -16,6 +16,8 @@ where you can specify the identifier for the genome you will be using. To view m
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/loaded_genomes.png" >
 
+# Loading tracks
+
 Once at least one genome has been specified, you can start loading data tracks by going to the menu and selecting ```Tracks``` -> ```Load Track```. 
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/track_menu_bar.png" width="400">
@@ -27,6 +29,8 @@ You will be presented with the following prompt:
 Where you can select the files you wish to load, and the genome that they should be displayed relative to. Using this menu the browser can load BAM, BED, BW (big-wig), GTF format files. After loading some tracks for each genome and setting the viewed coordinates, the browser should look something like this:
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/loaded_tracks.png" >
+
+# Loading genome alignments
 
 Once all your genomes have been loaded you can load whole genome alignments by going to the menu and selecting ```File```->```Load Alignments```. 
 
