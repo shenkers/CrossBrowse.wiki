@@ -8,9 +8,19 @@ Using the query box you can set the viewed coordinates for each genome by specif
 
 <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/navigate_by_gene.png" >
 
+Using the mouse one can re-center the viewed window by clicking on a single position, as below:
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/click_nav.png" >
+
+Similar to existing genome browsers, you can zoom in on a slice of the current view by using a mouse drag gesture to select the coordinates you would like to zoom in on:
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/sel_nav.png" >
+
 Zoom buttons allow the displayed segment to be zoomed in and out:
 
 In some instances the orientation of gene is flipped between two Genomes. In this case, the <img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/invert_ref_button.png" > button can be used to invert the frame of reference, so that chromosomal coordinates are displayed in decreasing order from left-to-right.
+
+<img src="https://github.com/shenkers/ComparativeBrowser/blob/wiki-images/flip_nav.png" >
 
 # Coordinate conversion (liftOver)
 
